@@ -1,72 +1,71 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=302db8&height=120&section=header" alt="header"/> 
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=TIMES&size=35&duration=3000&pause=700&color=302db8&width=435&lines=+++HI%2C+There++(ʘ‿ʘ)╯;++I'm+Taha)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=TIMES&size=35&duration=3000&pause=700&color=302db8&center=true&vCenter=true&width=435&lines=HI%2C+There++(ʘ‿ʘ)╯;I'm+Taha" alt="Typing SVG" />
+</p>
+
+
+<p align="center">
+  Computer Science & AI student at Cairo University (FCAI-CU) · Machine Learning & Data Analysis
+</p>  
 
 
 
-I'm a Computer Science & AI student specializing in Machine Learning Engineering & Data Analysis.
-Focused on extracting actionable insights through data analysis and building robust predictive models using ML.
-
-&nbsp;
-## 🛠️ Tech stack
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" height="60" alt="Python" title="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="60" height="60" alt="MySQL" title="MySQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="60" height="60" alt="C++" title="C++" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="60" height="60" alt="Scikit-Learn" title="Scikit-Learn" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="60" height="60" alt="Pandas" title="Pandas" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="60" height="60" alt="NumPy" title="NumPy" />
-&nbsp;
-
-## 🌐 Languages
-
-  <img width="90" height="60" alt="Flag_of_Egypt" src="https://github.com/user-attachments/assets/33e7fa46-a7fa-44dc-9522-bf06fa744eb2" /> 
-  <img width="96" height="60" alt="Flag_of_the_United_Kingdom_(5-8)" src="https://github.com/user-attachments/assets/30cf3c92-3fce-4476-983d-5910965245e5" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/taha-mohammed-hussein/"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn"/></a>
+  <a href="mailto:taha.m.hussain.12@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Gmail"/></a>
+  <a href="https://taha-m-h.github.io/portfolio-/"><img src="portfolio.svg" height="48" alt="Portfolio" title="Portfolio"/></a>
+</p>
 
 
-&nbsp;
 
 
-## 📫 How to reach me:
-</a>
-<a href="https://www.linkedin.com/in/taha-mohammed-hussein/"><img src="https://skillicons.dev/icons?i=linkedin" width="60" alt="LinkedIn" /></a>
-<a href="mailto:taha.m.hussain.12@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="60" alt="Gmail" /></a>
+---
+## 🔭 About
+
+- 🎓 CS & AI student, graduating 2029
+- 💼 Interned in Generative AI at **CIB** and Machine Learning at **NTI** (Summer 2026)
+- 📊 Completed the 180-hour Data Analyst track at **DEPI**
+- 🌱 Currently learning: deep learning, building an LLM from scratch
+
+
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+
+## 🌐 Spoken Languages
+
+  <img width="70" height="40" alt="Flag_of_Egypt" src="https://github.com/user-attachments/assets/33e7fa46-a7fa-44dc-9522-bf06fa744eb2" alt="Arabic" title="Arabic"/> 
+  <img width="70" height="40" alt="Flag_of_the_United_Kingdom_(5-8)" src="https://github.com/user-attachments/assets/30cf3c92-3fce-4476-983d-5910965245e5"alt="English" title="English" />
+
+
+## 🚀 Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [Flight Price Prediction](https://github.com/Taha-M-H/flight_price_prediction_nti_capstone_project) | NTI capstone: ML model predicting flight prices | Python, scikit-learn, Pandas |
+| Vole Machine Simulator | Simulator of the Vole machine architecture | C++ |
+
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Taha-M-H&show_icons=true&theme=midnight-purple&hide_border=true"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Taha-M-H&layout=compact&theme=midnight-purple&hide_border=true"/>
+</p>
+
+
+
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=302db8&height=120&section=footer" alt="footer"/>
 
-
-
-
-
-<!--
-**Taha-M-H/Taha-M-H** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-![My Skills](https://skillicons.dev/icons?i=py,cpp,mysql,pandas)
-
-
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" title="Python" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" title="MySQL" alt="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" height="40" title="C++" alt="C++"/>
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/scikitlearn.svg" width="40" height="40" title="Scikit-Learn" alt="Scikit-Learn"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40" title="Pandas" alt="Pandas"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40" title="NumPy" alt="NumPy"/>
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/microsoftexcel.svg" width="40" height="40" title="Excel" alt="Excel"/>
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/tableau.svg" width="40" height="40" title="Tableau" alt="Tableau"/>
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/powerbi.svg" width="40" height="40" title="Power BI" alt="Power BI"/>
-  <span style="font-size: 30px;" title="English">🇬🇧</span>
-  <span style="font-size: 30px;" title="Arabic (Egyptian)">🇪🇬</span>
-</p>
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
