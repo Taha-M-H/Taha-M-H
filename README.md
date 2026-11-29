@@ -61,7 +61,7 @@
 
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=Taha-M-H&show_icons=true&theme=midnight-purple&hide_border=true"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Taha-M-H&layout=compact&theme=midnight-purple&hide_border=true"/>
+  
 </p>
 
 
