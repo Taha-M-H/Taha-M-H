@@ -1,7 +1,7 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=302db8&height=120&section=header" alt="header"/> 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=TIMES&size=35&duration=3000&pause=700&color=302db8&center=true&vCenter=true&width=435&lines=HI%2C+There++(ʘ‿ʘ)╯;I'm+Taha" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=30&duration=3000&pause=700&color=302db8&center=true&vCenter=true&width=600&height=50&lines=HI%2C+There+%28%CA%98%E2%80%BF%CA%98%29%E2%95%AF;I%27m+Taha" alt="Typing SVG" />
 </p>
 
 
@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/taha-mohammed-hussein/"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn"/></a>
   <a href="mailto:taha.m.hussain.12@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Gmail"/></a>
-  <a href="https://taha-m-h.github.io/portfolio-/"><img src="portfolio.svg" height="48" alt="Portfolio" title="Portfolio"/></a>
+<a href="https://taha-m-h.github.io/portfolio-/"><img src="https://raw.githubusercontent.com/Taha-M-H/Taha-M-H/main/portfolio.svg" height="48" alt="Portfolio" title="Portfolio"/></a>
 </p>
 
 
