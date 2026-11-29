@@ -45,8 +45,8 @@
 
 ## 🌐 Spoken Languages
 
-  <img width="70" height="40" alt="Flag_of_Egypt" src="https://github.com/user-attachments/assets/33e7fa46-a7fa-44dc-9522-bf06fa744eb2" alt="Arabic" title="Arabic"/> 
-  <img width="70" height="40" alt="Flag_of_the_United_Kingdom_(5-8)" src="https://github.com/user-attachments/assets/30cf3c92-3fce-4476-983d-5910965245e5"alt="English" title="English" />
+  <img width="70" height="40" alt="Flag_of_Egypt" src="https://github.com/user-attachments/assets/33e7fa46-a7fa-44dc-9522-bf06fa744eb2" alt="Arabic-Native" title="Arabic-Native"/> 
+  <img width="70" height="40" alt="Flag_of_the_United_Kingdom_(5-8)" src="https://github.com/user-attachments/assets/30cf3c92-3fce-4476-983d-5910965245e5"alt="English-Fluent" title="English-Fluent" />
 
 
 ## 🚀 Featured Projects
