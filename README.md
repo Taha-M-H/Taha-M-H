@@ -55,6 +55,7 @@
 |---|---|---|
 | [Flight Price Prediction](https://github.com/Taha-M-H/flight_price_prediction_nti_capstone_project) | NTI capstone: ML model predicting flight prices | Python, scikit-learn, Pandas |
 | [Vole Machine Simulator](https://github.com/Taha-M-H/vole-machine-simulator-cpp) | Simulator of the Vole machine architecture | C++ |
+| [DEPI Capstone: Medical Insurance Analytics](https://github.com/Taha-M-H/DEPI-Capstone-Project) | 100K-record analytics pipeline (cleaning, star schema, dashboards) rebuilt and cross-checked across five tools (team of 3) | SQL, Python, Excel, Power BI, Tableau |
 
 
 ## 📈 GitHub Stats
