@@ -12,8 +12,8 @@
 
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/taha-mohammed-hussein/"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn"/></a>
-  <a href="mailto:taha.m.hussain.12@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Gmail"/></a>
+  <a href="https://www.linkedin.com/in/taha-mohammed-hussein/"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" title="Linkedin"/></a>
+  <a href="mailto:taha.m.hussain.12@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Gmail" title="Email"/></a>
 <a href="https://taha-m-h.github.io/portfolio-/"><img src="https://raw.githubusercontent.com/Taha-M-H/Taha-M-H/main/portfolio.svg" height="48" alt="Portfolio" title="Portfolio"/></a>
 </p>
 
