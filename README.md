@@ -54,7 +54,7 @@
 | Project | Description | Stack |
 |---|---|---|
 | [Flight Price Prediction](https://github.com/Taha-M-H/flight_price_prediction_nti_capstone_project) | NTI capstone: ML model predicting flight prices | Python, scikit-learn, Pandas |
-| Vole Machine Simulator | Simulator of the Vole machine architecture | C++ |
+| [Vole Machine Simulator](https://github.com/Taha-M-H/vole-machine-simulator-cpp) | Simulator of the Vole machine architecture | C++ |
 
 
 ## 📈 GitHub Stats
