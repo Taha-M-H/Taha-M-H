@@ -58,14 +58,6 @@
 | [DEPI Capstone: Medical Insurance Analytics](https://github.com/Taha-M-H/DEPI-Capstone-Project) | 100K-record analytics pipeline (cleaning, star schema, dashboards) rebuilt and cross-checked across five tools (team of 3) | SQL, Python, Excel, Power BI, Tableau |
 
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Taha-M-H&show_icons=true&theme=midnight-purple&hide_border=true"/>
-  
-</p>
-
-
 
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=302db8&height=120&section=footer" alt="footer"/>
